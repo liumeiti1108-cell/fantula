@@ -34,6 +34,8 @@
 
 
 
+
+- [最新Steam官方充值教程：3步完成钱包充值](docs/2026-12-02_latest-steam-official-wallet-topup-tutorial-guide.md) · 2026-12-02
 - [凡图拉商城为什么做Web版？最新3个省心原因](docs/2026-11-28_why-fantula-mall-uses-web-version-guide.md) · 2026-11-28
 - [最新esim卡和实体卡区别：出国旅游如何选看这3点](docs/2026-11-22_latest-esim-vs-physical-sim-card-differences-travel-guide.md) · 2026-11-22
 - [最新Steam礼品卡哪里买：3个靠谱挑选方法实测](docs/2026-11-22_latest-steam-gift-card-purchase-channels-and-selection-guide.md) · 2026-11-22
