@@ -35,6 +35,8 @@
 
 
 
+
+- [最新eSIM如何安装到手机：3步写入激活教程](docs/2026-12-03_latest-how-to-install-esim-on-phone-3-steps-guide.md) · 2026-12-03
 - [最新Steam官方充值教程：3步完成钱包充值](docs/2026-12-02_latest-steam-official-wallet-topup-tutorial-guide.md) · 2026-12-02
 - [凡图拉商城为什么做Web版？最新3个省心原因](docs/2026-11-28_why-fantula-mall-uses-web-version-guide.md) · 2026-11-28
 - [最新esim卡和实体卡区别：出国旅游如何选看这3点](docs/2026-11-22_latest-esim-vs-physical-sim-card-differences-travel-guide.md) · 2026-11-22
