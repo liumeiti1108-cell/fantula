@@ -37,6 +37,8 @@
 
 
 
+
+- [最新出国用eSIM要删原号码吗？3步搞定](docs/2026-12-06_latest-overseas-esim-keep-primary-number-3-steps.md) · 2026-12-06
 - [最新Steam充值卡会红信吗？3招安全核验](docs/2026-12-05_latest-steam-wallet-card-red-letter-risk-3-safety-checks.md) · 2026-12-05
 - [最新eSIM如何安装到手机：3步写入激活教程](docs/2026-12-03_latest-how-to-install-esim-on-phone-3-steps-guide.md) · 2026-12-03
 - [最新Steam官方充值教程：3步完成钱包充值](docs/2026-12-02_latest-steam-official-wallet-topup-tutorial-guide.md) · 2026-12-02
