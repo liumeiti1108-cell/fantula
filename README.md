@@ -40,6 +40,8 @@
 
 
 
+
+- [买游戏礼品卡怎么避免被骗？Steam充值卡风险与3条避坑红线](docs/2026-12-13_how-to-avoid-game-gift-card-scams-steam-risks.md) · 2026-12-13
 - [最新出国手机选eSIM还是实体卡？3步搞定](docs/2026-12-11_overseas-phone-esim-vs-physical-sim-3-steps.md) · 2026-12-11
 - [最新手机怎么充Steam充值卡？3步安全搞定](docs/2026-12-10_latest-mobile-steam-wallet-card-redeem-3-steps.md) · 2026-12-10
 - [最新出国用eSIM要删原号码吗？3步搞定](docs/2026-12-06_latest-overseas-esim-keep-primary-number-3-steps.md) · 2026-12-06
