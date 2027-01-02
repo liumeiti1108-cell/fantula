@@ -42,6 +42,8 @@
 
 
 
+
+- [2027 春节 9 天假怎么出国上网？泰国、韩国、新马热门地避坑对照](docs/2027-01-08_2027-cny-9-day-travel-esim-guide.md) · 2027-01-08
 - [国行手机能用 eSIM 吗？出发前、落地没网、回国后一次讲清](docs/2026-12-30_can-cn-iphone-use-esim-travel-guide.md) · 2026-12-30
 - [买游戏礼品卡怎么避免被骗？Steam充值卡风险与3条避坑红线](docs/2026-12-13_how-to-avoid-game-gift-card-scams-steam-risks.md) · 2026-12-13
 - [最新出国手机选eSIM还是实体卡？3步搞定](docs/2026-12-11_overseas-phone-esim-vs-physical-sim-3-steps.md) · 2026-12-11
